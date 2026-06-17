@@ -1,0 +1,17 @@
+{
+  "name": "docuverity",
+  "version": "1.0.0",
+  "description": "Forensic Document Analysis System",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Build successful'",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.20.0"
+  },
+  "devDependencies": {
+    "vercel": "^37.0.0"
+  }
+}

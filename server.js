@@ -171,7 +171,7 @@ app.post('/api/analyze', async (req, res) => {
 
 // Serve React app (catchall for frontend routing)
 app.get('*', (req, res) => {
-  res.sendFile(__dirname + '/public/index.html');
+  res.sendFile(new URL('./public/index.html', import.meta.url).pathname);
 });
 
 app.listen(port, () => {
